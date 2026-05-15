@@ -1,0 +1,13 @@
+.env
+
+asistente.py
+gemini.py
+
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+.DS_Store
+Thumbs.db
